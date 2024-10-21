@@ -1,0 +1,423 @@
+{{DISPLAYTITLE:''Dusk NPC'' walkthrough}}{{mod related|scope=article}}
+[[File:Dusk NPC mod portrait.jpg|frame|right]]This is a walkthrough for the quest content added by the ''[[Dusk NPC]]'' mod for ''[[Baldur's Gate II|BG2]]''.
+
+__TOC__
+
+== How to get him to join ==
+
+He approaches you in [[Waukeen's Promenade]], after you exit [[Irenicus's Dungeon]].
+
+== QUEST: The Shilmist Armor ==
+
+* Visit the [[Athkatla Slums|Slums district]] of [[Athkatla]] with Dusk in the party. Shortly afterwards<ref>Exact conditions:
+# It's been 60+ seconds of real time since you first entered the [[Athkatla Slums]] outdoors map with Dusk.
+# Dusk is in the party, close-by, and not incapacitated.
+# You are not in a dungeon, and not in combat.</ref>, Dusk initiates his first friendship talk<ref>About your captivity in Irenicus' Dungeon.</ref>, at the end of which he tells you that his armor is being upgraded by a friend in the docks.
+
+* Travel to the [[Athkatla Docks|Docks district]] of [[Athkatla]], and enter the door near the [[Shadow Thief Guildhall]] that's labeled "Mathyus' Hideout" on the area map {{location|x=1000|y=1400}}. Inside, '''Mathyus Davis''' greets Dusk<ref>Provided that Dusk is in the party.</ref>, and reports that he couldn't finish the armor because his beer-loving leprechaun went missing. Agree to find him.
+
+* OPTIONAL: Get some beer, specifically a mug of [[De'Tranion's Baalor Ale]]. (There's one that can be looted from a table on [[Renal Bloodscalp]]'s level of the [[Shadow Thief Guildhall]].)
+
+* Return to the outdoors map of the [[Athkatla Docks|Docks district]], and find '''Michelson, The Leprechaun''' standing on the roof of [[Mae'Var's Guildhall]] (accessible from the street to the north of it) {{location|x=3500|y=2000}}.<br>Provided that Dusk is in the party<ref>Otherwise, Michelson just runs away a short distance whenever you try to talk to him.</ref>, you can talk to Michelson:
+** CHOICE: ''Bribe him with 750 {{gp}}.''<br>Michelson accepts the money, and returns to Mathyus.
+** CHOICE: ''Bribe him with beer.''<br>Michelson accepts the mug of [[De'Tranion's Baalor Ale]] you give him, and returns to Mathyus.
+** CHOICE: ''Tell him a joke.''<br>The game lets you choose from three jokes. The paladin joke and dwarf joke don't impress Michelson, and just cause him to run away a short distance which means you have to talk to him again. But the nonsensical horse joke makes him laugh uncontrollably, and he agrees to return to Mathyus.
+** CHOICE: ''Call him "cute" or "adorable"''.<br>Michelson gets angry and turns your talking party member into a slime for 30 seconds. You can then talk to him again and start over.
+
+* Report back to '''Mathyus Davis''' in his hideout, to see Michelson by his side. Mathyus hands Dusk his upgraded armor<ref>"Aldant Family Armor", item code <code>P_DCHAN1</code>.</ref>, and also gives you a recipe book<ref>"Leprechaun Recipe Book", item code <code>P_BOOKM</code>.</ref> which lists additional item upgrades that he and Michelson can do for you (see the [[#Item upgrades]] section below).
+
+== QUEST: The Renegades of Sothillis ==
+
+* After completing the previous quest, Dusk resumes<ref name="friendship_talks">Usually, one talk every 60 minutes of real time <small>''(which is time that passes on your computer while the game is running, even if it is paused)''</small>.<br>However, talks get delayed as necessary to ensure that these conditions are met:
+* Dusk is in the party, near the protagonist, and not incapacitated.
+* The party is not in a dungeon, and not in combat.</ref> his friendship talks with the protagonist:
+** Talk 2: About Dusk's homeland, Cormyr.
+** Talk 3: About the strange troll attack that wiped out Dusk's military unit.
+
+* A while after<ref name="demolisher_time">Exact conditions:
+* It has been at least 15 minutes of real time since the friendship talk in question <small>''(which is time that passes on your computer while the game is running, even if it is paused)''</small>.
+* Dusk is in the party, near the protagonist, and not incapacitated.
+* The party is not in a dungeon, and not in combat.</ref> the third friendship talk, a messenger dog named '''Demolisher''' approaches your party. Dusk reads the note<ref name="demolisher_note">Not an in-game item; Only read during the "dialog" with the dog.</ref> attached to its collar, which says to return to Mathyus.
+
+* Travel to the [[Athkatla Docks|Docks district]] of [[Athkatla]], and speak to '''Mathyus Davis''' inside his hideout. He explains that he has a lead on those responsible for the troll attack, and marks the [[Windspear Hills]] on your worldmap.
+
+<ul><li>[[File:Dusk NPC mod Sothillisian renegades screenshot.png|thumb|right|The renegades]]Travel to the [[Windspear Hills]], and find '''Falon, the Orc Chieftain''' and her humanoid companions in the bottom-right map corner {{location|x=4900|y=3200}}. It turns out that they are renegades who defected from the [[w:c:forgottenrealms:Sythillisian Empire|Sothillisian Empire]]. They insist that they are innocent, and that they only carry a broken shield from Dusk's former unit because it mysteriously appeared in their camp.<br>Dusk's impulse is to attack them, but he asks you to make the decision because his judgment is clouded by grief. (This choice will have a profound impact on Dusk at the end of the quest!)
+* EVIL CHOICE: ''Kill the renegades.''
+** Tell Dusk to attack, and a fight breaks out. Defeat the four enemies, and optionally loot their bodies for the broken shield<ref name="renegades_shield">"Broken Shield of the Order of the Purple Dragon" <small>''(item upgrade ingredient)''</small>, item code <code>P_BRKSHL</code>.</ref> and a magic amulet<ref name="renegade_amulet">"Benork's Hope", item code <code>P_WSAM</code>.</ref>.
+* GOOD CHOICE: ''Find a new home for the renegades.''
+** Ask Dusk to stay his hand, and he calms down. The renegades give you the shield<ref name="renegades_shield"/>, and tell you that they want to peacefully resettle in Amn. Dusk suggests the paladin order in Athkatla.
+** Travel to the [[Temple District|Temple district]] of [[Athkatla]], enter the [[Most Noble Order of the Radiant Heart building|Order of the Radiant Heart]] building, and approach '''[[Ryan Trawl|Sir Ryan Trawl]]'''{{location|x=1500|y=1200}}. Dusk tells him about the renegades.<br>(If you haven't yet completed the base-game quest [[Seek Out and Investigate the Fallen Paladins]], Trawl asks you to do that first &ndash; so do, and then return).<br>Trawl then agrees to let the renegades live in the paladins' barracks.
+** Bring the good news to the renegades in the [[Windspear Hills]]. They thank you, reward you with a magic amulet<ref name="renegade_amulet"/>, and leave.</li></ul>
+
+* Once the renegades are gone<ref>Either because they are dead, or because you found them a new home.</ref>, '''Sornhil, the Enchanter''' teleports in<ref>Near where the renegades stood.</ref> and initiates conversation. He reveals that he is a member of a secret order with an interest in Dusk, and that he planted the shield on the renegades to try and trick Dusk into killing them. Then he hands you a magic orb<ref>"Mysterious Scarlet Orb" <small>''(quest item)''</small>, item code <code>P_ORBE1</code>.</ref> and leaves.
+
+<ul><li>Travel to the [[Athkatla Docks|Docks district]] of [[Athkatla]], and report back to '''Mathyus Davis''' inside his hideout. Dusk explains what happened. Mathyus reveals that Dusk can use Sornhil's magic orb to gain power, but that it is evil and should be cleansed. How this plays out, depends entirely on how you handled the renegades earlier:
+
+* ''If you took the evil path with the renegades:''<br>In this case, no matter what you say, Dusk uses the orb without cleansing it. He receives a vision from it, which convinces him to become [[evil]].
+* ''If you took the good path with the renegades:''<br>In this case, the leprechaun Michelson gifts you an additional magic ring<ref>"Forest Ring of Mir", item code <code>P_BELRNG</code>.</ref> during the conversation.<br>And no matter what you say, Dusk lets Michelson cleanse the orb before using it. He receives a vision from it, which convinces him to become [[good]].
+
+Both the evil and good version of the vision permanently change Dusk's [[alignment]], [[Ability Scores|ability scores]], and appearance, and give him bonus [[experience]], new innate abilities, and a second sword<ref name="orb_sword">The magic orb morphs into the respective sword during the vision.</ref>:
+
+{| class="wikitable"
+|-
+! 
+!width="50%"| [[Evil]] Dusk
+!width="50%"| [[Good]] Dusk
+|-
+!scope="row" style="text-align:left"| Portrait:
+| [[File:Dusk NPC mod evil portrait.jpg|110px]]
+| [[File:Dusk NPC mod good portrait.jpg|110px]]
+|-
+!scope="row" style="text-align:left"| [[Alignment]]<ref>Before the vision, his alignment is [[True Neutral]]. The only way to keep him that way, is to not finish this quest so that he never gets the vision.</ref>:
+| [[Neutral Evil]]
+| [[Neutral Good]]
+|-
+!scope="row" style="text-align:left"| [[Experience]]:
+| +{{XP|500000}} (Dusk only)
+| +{{XP|100000}} (Dusk only)
+|-
+!scope="row" style="text-align:left"| Stats:
+| +2 [[Strength|STR]], +6 [[Dexterity|DEX]], -2 [[Wisdom|WIS]]<br><small>''(enough to dual-class into [[Thief]])''</small>
+| +1 [[Wisdom|WIS]]<br><small>''(just 1 point shy of being able to dual-class into [[Cleric]])''</small>
+|-
+!scope="row" style="text-align:left"| Innate<br>Abilities:
+| "Steel Warrior" <small>''([[Stoneskin]] for 3 hours; 3/day)''</small>;<br>"Fear" <small>''(close-by enemies [[panic]] for 4 rounds and may drop weapons; 2/day)''</small>
+| "Last Effort" <small>''(heals 20 [[HP]] to all in 6-meter radius; 1/day)''</small>
+|-
+!scope="row" style="text-align:left"| Sword:
+| "Crimson sword" <small>''([[bastard sword]] +3; +1 magic dmg, +1 fire dmg, drains 1 [[HP]]/hit, regeneration 1 [[HP]]/[[round]], +5 [[HP]], +5% fire resist.; can be upgraded)''</small><ref>Item code <code>P_SWEVI1</code>.</ref>
+| "Emerald sword" <small>''([[bastard sword]] +3; +1 magic dmg, +1 [[APR]], +1 [[Armor Class|AC]], +5% physical resist.; can be upgraded)''</small><ref>Item code <code>P_SWGOO1</code>.</ref>
+|}
+</li></ul>
+
+== QUEST: The Revenge of the First Sword ==
+
+* After completing the previous quest, Dusk resumes<ref name="friendship_talks"/> his friendship talks with the protagonist:
+** Talk 4: About Celine, the elf woman who saved Dusk's life after the troll attack.
+** Talk 5: About Dusk's time with the elves of Shilmista.
+** Talk 6: About Dusk and Celine's journey to Tethyr.
+
+* A while after<ref name="demolisher_time"/> the sixth friendship talk, the messenger dog '''Demolisher''' appears again. It carries a note<ref name="demolisher_note"/> urging Dusk to return to Mathyus.
+
+* Travel to the [[Athkatla Docks|Docks district]] of [[Athkatla]], and speak to '''Mathyus Davis''' inside his hideout. This time, he is sure that he found the ''real'' culprits of the troll attack, and he marks the [[Druid Grove]] on your worldmap.
+** OPTIONAL: If you found a new home for the renegades during the previous quest, then in this conversation with Mathyus, you can choose whether you want their help in the upcoming battle. If you say yes, Mathyus arranges it and gives you an orb<ref>"Teleportation Orb" <code style="color:grey"><small>[P_ORBET1]</small></code>.</ref> that will summon them when the time comes.
+
+[[File:Dusk NPC mod Puki screenshot.png|thumb|right|Puki and Dusk]]
+* Travel to the [[Druid Grove]] outdoors area. Shortly after you arrive, '''Valatar, the Conjurer''' teleports in and initiates dialog. After implying he's part of the same organization as the previous mage who harassed Dusk, he teleports away again &ndash; but leaves a hostile [[Pit Fiend|pit fiend]] named '''Puki''' behind. Defeat it; it drops its heart<ref>"Demon Heart" <code style="color:grey"><small>[P_DEMHE]</small></code>.</ref> and two magic items<ref>"Breath of Lineage" <code style="color:grey"><small>[P_WSRNG1]</small></code> <small>''(magic ring)''</small>; and "Steel Warrior" <code style="color:grey"><small>[P_NBK01]</small></code> <small>''(grants a permanent innate ability)''</small>.</ref> for Dusk.<br>When you pick up the heart, Dusk initiates dialog and stabs it with the sword he received at the end of the previous quest, which upgrades that sword to a more powerful version<ref>"Enhanced Crimson Sword" <code style="color:grey"><small>[P_SWEVI2]</small></code>; or "Enhanced Emerald Sword" <code style="color:grey"><small>[P_SWGOO2]</small></code>.</ref>
+
+<ul><li>Enter the [[Troll Mound]] in the bottom-left corner of the [[Druid Grove]] map. Prepare for a very tough battle, and walk forward until the '''Mysterious Ferret''' {{location|x=1000|y=900}} sees you and starts a cutscene. It turns out to be '''Alabarza, the Mutilator''' &ndash; the orc chieftain who led the attack on Dusk's old unit. Alabarza's eight companions appear as well. If Mathyus gave you the orb earlier, then it summons Sir Ryan Trawl and the renegades as your allies now.<br>At the end of the cutscene, you find your party and allies in the center, surrounded by enemies. Defeat them.
+
+{{textbox start|title=Enemy details & loot|collapsed=yes}}
+
+{| class="wikitable"
+|-
+! Foe
+! Stats
+|-
+| Alabarza, the Mutilator
+| Male [[Half-orc]] Fighter, level 18, 200 [[HP]], immune to +2 weapons and lower, 90% missile/physical<ref name="physical_resist"/> resist., 50% magic/elemental resist.
+|-
+| Tongas, the sorcerer
+| [[Yuan-ti]] Mage, level 16, 170 [[HP]], [[AC]] 9.<br>Attacks with spells.
+|-
+| Toxsan-Chimi, the ettin
+| Male [[Ettin]], level 16, 375 [[HP]], [[AC]] -4, 90% missile resist., 50% physical resist.<ref name="physical_resist">Resistance against Slashing, Crushing, Percing damage.</ref>, 65% fire/electr. resist., 25% acid/cold resist.<br>Attacks in melee ''(crushing damage, 3 [[APR]], [[THAC0]] -9)''.
+|-
+| Komar, the ogre
+| [[Ogre]], level 15, 480 [[HP]], [[AC]] -8, 85% slashing/crushing resist., 75% missile/piercing resist, 25% magic/elemental resist.<br>Attacks in melee ''(crushing damage, 2 [[APR]], [[THAC0]] -1)''.
+|-
+| Kocha, the berserker
+| [[Troll]], level 6, 200 [[HP]], [[AC]] -6, 25% missile/physical<ref name="physical_resist"/> resist., 60% magic/cold/electr. resist., 20% acid/fire reist.<br>Attacks with claws ''(piercing damage, inflicts [[Slow]])''.
+|-
+| Serrano, the butcher
+| Male [[Orc]] Fighter, level 18, 245 [[HP]], [[AC]] -4, 40% missile/physical<ref name="physical_resist"/> resist., 25% magic/elemental resist.<br>Attacks with +4 sword ''(slashing damage, drains [[THAC0]], 2.5 [[APR]], [[THAC0]] -8)''.
+|-
+| Xeb'Tian, the torturer
+| [[Yuan-ti]] Fighter, level 18, 200 [[HP]], [[AC]] -4, 40% missile/physical<ref name="physical_resist"/> resist., 50% magic/electr. resist., 25% fire resist., 125 % cold resist, 100% acid/poison resist.<br>Attacks in melee ''(piercing + cold damage, 2 [[APR]], [[THAC0]] -3)''.
+|-
+| Bob
+| [[Umber Hulk]], level 12, 110 [[HP]], [[AC]] -4, 50% missile/physical<ref name="physical_resist"/> resist., 15% magic resist., 10% elemental resist.<br>Attacks with claws ''(crushing damage)''.
+|-
+| Mike
+| [[Umber Hulk]], level 12, 110 [[HP]], [[AC]] -4, 50% missile/physical<ref name="physical_resist"/> resist., 15% magic resist., 10% elemental resist.<br>Attacks with claws ''(crushing damage)''.
+|}
+
+''Combat advice:''
+
+* [[Summonings|Summon creatures]] and buff your party (with spells, potions, etc.) before starting the cutscene.
+* Don't worry if Sir Ryan Trawl and the renegades get killed &ndash; they will be resurrected after the battle.
+* Once many enemies cluster around your party, use mass debuffs that only affect enemies, such as [[Greater Malison]] followed by [[Slow]] or [[Confusion (wizard)|Confusion]].
+* ...
+
+''Loot:''
+
+* "Path of the Ancestors" <code style="color:grey"><small>[P_WSBOOT]</small></code> <small>''(boots, movement speed +50%, [[Free Action (status effect)|Free Action]], +13% cold/electr. resist.; Wizard Slayers only)''</small>.
+* "Aznagarb's Defense" <code style="color:grey"><small>[P_WSBRAC]</small></code> <small>''(bracers, THAC0 +1, [[Stoneskin]] 1/day, [[Cure Critical Wounds]] 2/day; Wizard Slayers only)''</small>.
+* "Protection of Aznagarb" <code style="color:grey"><small>[P_WSCLK]</small></code> <small>''(cloak, +1 [[Charisma|CHA]], [[AC]] +1, piercing [[[AC]] +5; Wizard Slayers only)''</small>.
+* 2&times; "Steel Warrior" <code style="color:grey"><small>[P_NBK01]</small></code> <small>''(consumable that permanently adds a 1/day Stoneskin-like innate ability; Warriors only)''</small>.
+* [[Bastard Sword +2]], [[Full Plate Mail +1]], 4500 + 2590 + 1000 {{gp}}, minor loot
+
+{{textbox end}}
+
+<p style="margin-bottom:0">After the battle, pick up all other loot besides Alabarza's, first.<br>
+When you pick up the loot<ref>Specifically, the "Path of the Ancestors" boots.</ref> from '''Alabarza, the Mutilator''''s body, it turns out he's not quite dead yet, and he initiates dialog:</p>
+* ''If Dusk is alive and [[evil]]:''<br>Dusk kills Alabarza, and gets a trophy<ref name="alabarza_hand">"Alabarza's Hand" <code style="color:grey"><small>[P_MANO]</small></code> <small>''(crafting component)''</small></ref>, his old unit's gear<ref name="gear">"Cormyran Gear" <code style="color:grey"><small>[P_RESTOS]</small></code> <small>''(crafting component)''</small></ref>, and 4500 {{gp}}.
+* ''If Dusk is alive and [[good]]:''<br>Dusk gets Alabarza to reveal that the attack was ordered by the mages Sornhil, Valatar, and Kalanda. Alabarza dies, and Dusk gets his old unit's gear<ref name="gear"/> and 4500 {{gp}}.
+* ''If Dusk is dead'':<br>Alabarza dies, and you get 4500 {{gp}}.
+
+If the renegades fought on your side, then '''Michelson, The Leprechaun''' appears now<ref>After the final conversation With Alabarza.</ref> to revive them, and teleports your party back to the [[Athkatla City Gates|Gates district]] of [[Athkatla]].
+</li></ul>
+
+<ul><li>Travel to the [[Athkatla Docks|Docks district]] of [[Athkatla]], and report back to '''Mathyus Davis''' inside his hideout. This can play out in different ways:
+* ''If Dusk is [[evil]]:''
+** Dusk murders Mathyus, Michelson, and Demolisher. An evil [[Shadow Fiend|shadow fiend]] named '''Danctian''' appears, and Dusk explains that he made a dead with it. You receive {{XP|100000}}, and provided<ref>Otherwise, you only get the two-handed sword versison of "Mugenjin" with no choice and and no other gold or items.</ref> that Dusk got the Cormyran gear<ref name="gear"/> from Alabarza, Danctian takes it and uses it to craft several magic items for you.
+** Danctian takes up residence here, effectively replacing Mathyus and Michelson. He can do the same item upgrades for you that Michelson could do, having absorbed his power.
+* ''If Dusk is [[good]]:''
+** Dusk explains to Mathyus what happened. Provided<ref>Otherwise, you instead get 50,000 {{gp}} and {{XP|150000}} but no items.</ref> that Dusk got the Cormyran gear<ref name="gear"/> from Alabarza, you receive {{XP|100000}} and Michelson takes the gear and uses it to craft several magic items for you.
+* ''If Dusk died in the battle, and you didn't revive him:''
+** In this case you receive 25,000 {{gp}} and {{XP|50000}} (but no items), and Mathyus, Michelson, and Demolisher leave forever.
+
+These are the magic items that Michelson or Danctian craft for you from the gear<ref name="gear"/> of Dusk's old unit:
+
+{{textbox start|title=Items from the Cormyran Gear|collapsed=yes}}
+First, every Bioware or Beamdog companion who is in your party at the time of this conversation, receives a personalized gift:
+
+{| class="wikitable"
+|-
+! Companion
+! Reward
+|-
+| [[Aerie]]
+| "Baervan's Emblem" <code style="color:grey"><small>[P_NBK02]</small></code> <small>''(consumable; permanent +2 [[Intelligence|INT]], +2 [[Wisdom|WIS]], +8 [[HP]]; Aerie only)
+|-
+| [[Anomen]]
+| "Delryn Sword" <code style="color:grey"><small>[P_SWANOM]</small></code> <small>''(longsword +5; +1d6 electr. dmg; +1 [[AC]]; +20% magic resist.; longsword grandmastery; Anomen only)''</small>.
+|-
+| [[Cernd]]
+| "Storm Orb" <code style="color:grey"><small>[P_NBK11]</small></code> <small>''(consumable; permanent +4 [[HP]]; permanent innate ability that summons an Animal spirit 3/day; Cernd only; level 13+)''</small>.
+|-
+| [[Dorn]]
+| "Night Knives Gloves" <code style="color:grey"><small>[P_DORNBR]</small></code> <small>''(gauntlets; [[Blade Barrier]] 1/day; Dorn only)''</small>.
+|-
+| [[Edwin]]
+| "Tome of Thayan Dexterity" <code style="color:grey"><small>[P_NBK12]</small></code> <small>''(consumable; permanent +7 [[Dexterity|DEX]]; Edwin only; level 15+)''</small>.
+|-
+| [[Haer'Dalis]]
+| "Tiefling Scroll" <code style="color:grey"><small>[P_NBK06]</small></code> <small>''(consumable; permanent +4 [[Intelligence|INT]], +4 [[Constitution|CON]], +10% magic resist.; Tieflings only)''</small>.<br><span style="color:red">BUG: He gets the Jan's potion, instead.</span>
+|-
+| [[Hexxat]]
+| "Ruby Liquid Potion" <code style="color:grey"><small>[P_HEXX]</small></code> <small>''(consumable; permanment +35 [[HP]]; Hexxat only)''</small>.
+|-
+| [[Imoen]]
+| "Fortress of Bhaal" <code style="color:grey"><small>[P_NBK08]</small></code> <small>''(consumable; permanent +7 [[Strength|STR]], +1 [[Dexterity|DEX]], +1 [[Intelligence|INT]]; Imoen only)''</small>.
+|-
+| [[Jaheira]]
+| "Harper's Strength" <code style="color:grey"><small>[P_NBK09]</small></code> <small>''(consumable; permanent +2 [[Strength|STR]], +3 [[Wisdom|WIS]]; Jaheira only)''</small>.
+|-
+| [[Jan]]
+| "Gnomish Potion" <code style="color:grey"><small>[P_NBK07]</small></code> <small>''(consumable; permanent +1 [[Dexterity|DEX]], +3 [[Intelligence|INT]]; Jan only)''</small>.
+|-
+| [[Keldorn]]
+| "Spirit of Justice" <code style="color:grey"><small>[P_KELD1]</small></code> <small>''(consumable; permanent +20 [[HP]], grandmastery in two-handed swords; Keldorn only)''</small>.
+|-
+| [[Korgan]]
+| "Golden Axe" <code style="color:grey"><small>[P_AX1H99]</small></code> <small>''(battle axe +5; 10% chance to kill target on hit on failed death save -4; hits inflict fear for 30 sec on failed death save; +1 [[Constitution|CON]]; +1 [[AC]]; Korgan only)''</small>.
+|-
+| [[Mazzy]]
+| "Blessing of Arvoreen" <code style="color:grey"><small>[P_NBK04]</small></code> <small>''(consumable; permanent +7 [[Strength|STR]], [[Dispel Magic]] 2/day, [[True Sight]] 2/day; Mazzy only)''</small>.
+|-
+| [[Minsc]]
+| "Rashemen Wisdom Potion" <code style="color:grey"><small>[P_POTN99]</small></code> <small>''(consumable; permanent +11 [[Wisdom|WIS]]; Minsc only; level 12+)''</small>.
+|-
+| [[Nalia]]
+| "De'Arnise Mantle" <code style="color:grey"><small>[P_NALIT]</small></code> <small>''(cloak; +3 [[AC]]; +1 saves; +25 magic resist.; Nalia only)''</small>.
+|-
+| [[Neera]]
+| "Wild Magic Potion" <code style="color:grey"><small>[P_NEEPTN]</small></code> <small>''(consumable; permanent +1 [[Intelligence|INT]], +1 [[Constitution|CON]], +20 [[HP]]; Neera only)''</small>.
+|-
+| [[Rasaad]]
+| "White Light Potion" <code style="color:grey"><small>[P_RASPTN]</small></code> <small>''(consumable; permanent +2 [[Constitution|CON]], +20 [[HP]], +25% magic resist.; Rasaad only)''</small>.
+|-
+| [[Valygar]]
+| "Sanctified Studies of Corthala" <code style="color:grey"><small>[P_NBK05]</small></code> <small>''(consumable; permanent +4 [[Wisdom|WIS]], katana grandmastery; Valygar only)''</small>.
+|-
+| [[Viconia]]
+| "Night's Vitality" <code style="color:grey"><small>[P_NBK03]</small></code> <small>''(consumable; permanent +4 [[Strength|STR]], +8 [[Constitution|CON]]; Viconia only)''</small>.
+|-
+| [[Wilson]]
+| "Winter flowers and fruits" <code style="color:grey"><small>[P_WILS]</small></code> <small>''(consumable; grants innate ability "Poolster" 3/day, which launches a projectile attack; Wilson only)''</small>.
+|-
+| [[Yoshimo]]
+| "Crushing Katana" <code style="color:grey"><small>[P_YOSHIT]</small></code> <small>''(katana +4; +1d10 blunt dmg; not restricted to Yoshimo)''</small>.
+|}
+
+Secondly, Dusk receives:
+* "Purple Dragon Amethyst" <code style="color:grey"><small>[P_GEMDR1]</small></code> <small>''(item upgrade ingredient)''</small>
+
+Lastly, your protagonist is allowed to choose one of the following three gift packages:
+
+* CHOICE: ''"gold and tomes":''
+** 100,000 {{gp}}
+** [[Manual of Gainful Exercise]] (STR +1)
+** [[Manual of Bodily Health]] (CON +1)
+** [[Manual of Quickness of Action]] (DEX +1)
+** [[Tome of Understanding]] (INT +1)
+** [[Tome of Clear Thought]] (WIS +1)
+** [[Tome of Leadership and Influence]] (CHA +1)
+
+* CHOICE: ''"magic items":''
+** "Mage Armor" <code style="color:grey"><small>[P_CHAN99]</small></code> <small>''(chain mail, [[AC]] 5, +10 [[[HP]], does not restrict mage spells)''</small>.
+** "Kikuichimonji" <code style="color:grey"><small>[P_SW1H01]</small></code> <small>''(katana +4, 20% chance to haste wielder for 15sec on hit)''</small>.
+** "Jissen-kenbu" <code style="color:grey"><small>[P_SW1H02]</small></code> <small>''(wakizashi +3, +1d2 cold damage, [[Mirror Image]] 1/day)''</small>.
+** "Kaiten-kenbu" <code style="color:grey"><small>[P_SW1H05]</small></code> <small>''(wakizashi +3, +1d3 electr. damage, +3 [[AC]])''</small>.
+** "Steel Warrior" <code style="color:grey"><small>[P_NBK01]</small></code> <small>''(consumable that permanently adds a 1/day [[Stoneskin]]-like innate ability; Warriors only)''</small>.
+
+* CHOICE: ''"legendary sword":''
+** ''If Dusk is [[evil]]:''<br>"Mugenjin" <small>''(sword +5; +2d4 fire dmg; 15% chance to insta-kill target on hit if it fails a Death save at -1; +2 [[Charisma|CHA]]; +1 [[Wisdom|WIS]]/[[Intelligence|INT]]; +10% HP; non-Lawful only)''</small><br>As desired either as a long sword <code style="color:grey"><small>[P_SW1H13]</small></code>, katana <code style="color:grey"><small>[P_SW1H03]</small></code>, scimitar <code style="color:grey"><small>[P_SW1H33]</small></code>, or two-handed sword<code style="color:grey"><small>[P_SW1H23]</small></code>.
+** ''If Dusk is [[good]]:''<br>"Shin-Ushi" <small>''(sword +5; +4 dmg vs evil; double dmg vs. undead; 15% of hits haste wielder for 10 sec; hits paralyze target for 5 sec on failed Spell save -1; hits knock humans/semi-humans to sleep on failed Poison save -1; immunity to level drain; non-Evil only)''</small><br>As desired either as a long sword <code style="color:grey"><small>[P_SW1H14]</small></code>, katana <code style="color:grey"><small>[P_SW1H04]</small></code>, scimitar <code style="color:grey"><small>[P_SW1H34]</small></code>, or two-handed sword <code style="color:grey"><small>[P_SW1H24]</small></code>.
+{{textbox end}}
+</li></ul>
+
+== QUEST: The Order of Mages ==
+
+* During/after the previous quest, Dusk resumes<ref name="friendship_talks"/> his friendship talks with the protagonist:
+** Talk 7: About Dusk's audience with the queen of Tethyr.
+** Talk 8: About the first time Dusk considered marrying Celine.
+** Talk 9: About Dusk's marriage proposal to Celine.
+** Talk 10: About Dusk and Celine's wedding.
+** Talk 11: About Dusk and Celine being sent on a mission by a strange messenger.
+** Talk 12: About the ambush in which a mage placed a curse on Celine.
+** Talk 13: About Celine's death.
+
+* At the end of the 13th friendship talk, you receive the first journal entry for this quest, pointing out Dusk's desire to find Anthagar, the mage who lethally cursed Dusk's wife.
+
+* ...
+
+== Item upgrades ==
+
+After completing Dusk's first quest, [[#QUEST: The Shilmist Armor|&uarr;&thinsp;The Shilmist Armor]], Mathyus Davis and Michelson can perform the following item upgrades for you:
+
+{| class="wikitable"
+|-
+!width="50%"| Input
+!width="50%"| Output
+|-
+|
+<p style="margin-bottom:0"><small>''From Dusk's starting equipment:''</small></p>
+* Reforged Cormyrean sword <code style="color:grey"><small>[P_SWR1]</small></code>
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[The Book of Kaza]]
+* 1 scroll of [[Protection From Undead]]
+* 1 [[Moonbar Gem]]
+* 1 [[Turquoise Gem]]
+* 1 [[King's Tears]]
+* 7500 {{gp}}
+| Cormyrean Sword of Disruption <code style="color:grey"><small>[P_SW1HDR]</small></code><br><small>''(bastard sword +5; +1 electr. dmg; +1 acid dmg; +2d6+4 dmg to undead; destroys undead on hit on failed Death save -4; immunity to level drain; Dusk only)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''From Dusk's 1st quest:''</small></p>
+* Aldant Family Armor <code style="color:grey"><small>[P_DCHAN1]</small></code>
+<p style="margin-bottom:0"><small>''From Dusk's 2nd quest:''</small></p>
+* Broken Shield of the Order of the Purple Dragon <code style="color:grey"><small>[P_BRKSHL]</small></code>
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* 1 [[Horn Coral Gem]]
+* 1 [[Black Opal]]
+* 7500 {{gp}}
+| Cormyr Defense <code style="color:grey"><small>[P_DPLAT1]</small></code><br><small>''(plate mail; [[AC]] -1; +1 [[Strength|STR]]; +20% magic resist.; Dusk only)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[Bracers of Defense AC 8]]
+* 1 scroll of [[Protection From Petrification]]
+* 1 [[Jasper Gem]]
+* 3000 {{gp}}
+| Stone Defense Bracers <code style="color:grey"><small>[P_BRAC99]</small></code><br><small>''(bracers; +2 [[AC]]; +10 [[HP]]; [[Stoneskin]] 2/day)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[Ashideena +2]]
+* [[Staff of Thunder and Lightning +2]]
+* 1 scroll of [[Lightning Bolt]]
+* 1 [[Wand of Paralyzation]]
+* 1 [[Bloodstone Amulet]]
+* 1 [[Ruby Ring]]
+* 25,000 {{gp}}
+| Crimson Thunder <code style="color:grey"><small>[P_HAMM1]</small></code><br><small>''(war hammer +5; +1d6 electr. dmg; paralyzes victim for 6 sec on hit on failed Spell save; [[Call Lightning]] 3/day; +%50 electr. resist.)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[Karajah's Life and Death +3]]
+* 1 [[Fire Agate Gem]]
+* 1 scroll of [[Protection From Fire]]
+* 1 [[Necklace of Form Stability]]
+* 7000 {{gp}}
+| Wildfire <code style="color:grey"><small>[P_LEAT01]</small></code><br><small>''(leather armor +3; AC 2; +30% fire resist.; [[Fireshield (Red)|Fireshield]] 3/day; Shapeshifters only)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[Wyvern's Tail +2]]
+* 1 scroll of [[Protection From Poison]]
+* 1 scroll of [[Vampiric Touch]]
+* 1 [[Potion of Regeneration]]
+* 1 [[Star Diopside Gem]]
+* 1 [[Sphene Gem]]
+* 25,000 {{gp}}
+| Venom Strike <code style="color:grey"><small>[P_VENOM]</small></code><br><small>''(club +5; +1d5 poison dmg; +15% chance on hit to drain 4 levels from target for 20 [[HP]] and [[haste]] and +3 [[Strength|STR]] for 30 sec on wielder)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[Battle Axe +1]]
+* [[Helm of Charm Protection]]
+* 1 scroll of [[Larloch's Minor Drain]]
+* 1 [[Potion of Cold Resistance]]
+* 1 [[Iol Gem]]
+* 12,500 {{gp}}
+| Larloch's Fang <code style="color:grey"><small>[P_SW1H00]</small></code><br><small>''(battle axe +3; +1d3 cold dmg; heals wielder by 3 [[HP]] on hit; charm immunity)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''Misc.:''</small></p>
+* [[Bastard Sword +2]]
+* 1 scroll of [[Protection From Cold]]
+* 1 [[Lynx Eye Gem]]
+* 1 [[Aquamarine Gem]]
+* 1 [[Diamond]]
+* 12,500 {{gp}}
+| Hellfrost <code style="color:grey"><small>[P_SW1H06]</small></code><br><small>''(bastard sword +3; +2d3 cold dmg; confuses target for 18 sec on hit on failed Spell save +4)''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''From earlier item upgrade:''</small></p>
+* Cormyr Defense <code style="color:grey"><small>[P_DPLAT1]</small></code>
+<p style="margin-bottom:0"><small>''From Dusk's 3rd quest:''</small></p>
+* Purple Dragon Amethyst <code style="color:grey"><small>[P_GEMDR1]</small></code>
+| Salus <code style="color:grey"><small>[P_PLATD1]</small></code><br><small>''(plate mail; [[AC]] -2; +2 [[Strength|STR]]; +25% magic resist.; +10% physical resist.; Dusk only)''</small>
+
+<small style="color:red">''Mutually exclusive with next!''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''From earlier item upgrade:''</small></p>
+* Cormyrean Sword of Disruption <code style="color:grey"><small>[P_SW1HDR]</small></code>
+<p style="margin-bottom:0"><small>''From Dusk's 3rd quest:''</small></p>
+* Purple Dragon Amethyst <code style="color:grey"><small>[P_GEMDR1]</small></code>
+| Rex <code style="color:grey"><small>[P_SW2HDR]</small></code><br><small>''(bastard sword +5; +1d2 electr. dmg; +1d2 acid dmg; +2d6+4 dmg to undead; destroys undead on hit on failed Death save -4; 15% chance to slow target on hit for 10 sec; immunity to level drain; Dusk only)''</small>
+
+<small style="color:red">''Mutually exclusive with previous!''</small>
+|-
+|
+<p style="margin-bottom:0"><small>''From Dusk's starting equipment:''</small></p>
+* Reinforced Shilmist Staff <code style="color:grey"><small>[P_STF1]</small></code>
+<p style="margin-bottom:0"><small>''From Dusk's 2nd quest:''</small></p>
+* Benork's Hope <code style="color:grey"><small>[P_WSAM]</small></code>
+<p style="margin-bottom:0"><small>''From Dusk's 3rd quest:''</small></p>
+* Breath of Lineage <code style="color:grey"><small>[P_WSRNG1]</small></code>
+* Aznagarb's Defense <code style="color:grey"><small>[P_WSBRAC]</small></code>
+* Path of the Ancestors <code style="color:grey"><small>[P_WSBOOT]</small></code>
+* Protection of Aznagarb <code style="color:grey"><small>[P_WSCLK]</small></code>
+<p style="margin-bottom:0"><small>''?:''</small></p>
+* Benork's Fortitude <code style="color:grey"><small>[P_WSASH]</small></code>
+* Iris of Tempus <code style="color:grey"><small>[P_WSHELM]</small></code>
+* Calia's Heartbeat <code style="color:grey"><small>[P_WSRNG2]</small></code>
+| Royal Avenger <code style="color:grey"><small>[P_WSSTP]</small></code><br><small>''(quarterstaff +5; 1d10+6 piercing dmg; +1d4 poison dmg; dispel magic on target on hit; poison target on hit on failed Death save; +2 [[Strength|STR]]; Wizard Slayers only)''</small>
+|}
+
+{{references|title=Footnotes|hide=yes}}
+[[Category:Mod walkthroughs]]
